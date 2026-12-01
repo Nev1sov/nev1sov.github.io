@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nev1sov.bargybeatstudio",
+        "sha256_cert_fingerprints": ["FD:1B:5D:54:90:A8:B4:41:D8:0E:55:1C:D8:D7:D3:A5:90:83:36:77:EC:5B:36:A7:75:9A:66:C2:F8:88:73:C0"]
+      }
+    }]
