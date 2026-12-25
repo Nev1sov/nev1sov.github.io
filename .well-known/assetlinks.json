@@ -11,5 +11,18 @@
         "99:DD:7E:37:E6:1D:A8:F0:CA:D3:33:0B:47:CB:88:A4:54:33:1F:BF:CE:58:F0:AF:AA:E2:2D:E9:9A:69:F5:1B"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.use_as_origin"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nev1sov.bargybeatstudio",
+      "sha256_cert_fingerprints": [
+        "FD:1B:5D:54:90:A8:B4:41:D8:0E:55:1C:D8:D7:D3:A5:90:83:36:77:EC:5B:36:A7:75:9A:66:C2:F8:88:73:C0",
+        "99:DD:7E:37:E6:1D:A8:F0:CA:D3:33:0B:47:CB:88:A4:54:33:1F:BF:CE:58:F0:AF:AA:E2:2D:E9:9A:69:F5:1B"
+      ]
+    }
   }
 ]
